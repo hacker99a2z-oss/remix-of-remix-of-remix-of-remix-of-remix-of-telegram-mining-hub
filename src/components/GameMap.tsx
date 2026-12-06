@@ -4,7 +4,7 @@ import { WaterPumpControl } from "./WaterPumpControl";
 import { PlayerCharacter } from "./PlayerCharacter";
 import { PlayerJoystick } from "./PlayerJoystick";
 import type { MoveInput } from "@/game/sim/player";
-import mapImage from "@/assets/mining_map_cleared_right_v2.png.asset.json";
+import mapImage from "@/assets/mining_map_reference_open_infield.png.asset.json";
 import { MiningAttendant } from './MiningAttendant';
 import { WaterKeeper } from './WaterKeeper';
 import { createMiningRuntime } from '@/game/sim/mining-runtime';
@@ -114,7 +114,7 @@ export function GameMap() {
       >
         <img
           src={mapImage.url}
-          alt="Gold mine and water pond map"
+          alt="Gold mine, water pond and winding race track with an open green infield"
           draggable={false}
           fetchPriority="high"
           className="pointer-events-none absolute top-0 left-0"

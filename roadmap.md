@@ -21,3 +21,4 @@
 - [x] Remove the two red-marked trees and blend those spots into the surrounding grass.
 - [x] Build the annotated race track along the exact red center path with uniform width, red-white curbs and gap-free tyre rows; omit the accidental dark line.
 - [x] Remove the race track again; restore the open grass right side.
+- [x] Restore the uploaded reference track, remove its marked horizontal crossbar, and clear the marked infield to green ground without moving the existing game objects.

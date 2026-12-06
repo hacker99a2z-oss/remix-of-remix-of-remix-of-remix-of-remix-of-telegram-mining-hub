@@ -36,7 +36,7 @@ use the editor.
 - Custom road overlays use fixed world coordinates calibrated against the annotation's unchanged landmarks, not viewport sizing, so panning and different screen sizes keep paths aligned with scenery.
 - Roadside fences share the road overlay's world placement; railway cutouts render above terrain to keep original rail pixels visible.
 - Water-delivery timing and road waypoints live in a pure TypeScript module; one requestAnimationFrame stepper shares each deterministic state with the 3D worker and separate water-level bucket so panning never changes the route.
-- Home map uses mining_map_cleared_right_v2.png.asset.json at native 1882×1671 (no race track; open grass on the right); object coordinates and dirt-road collision stay unchanged.
+- Home map uses the reference-derived open-infield race-track asset at native 1882×1671; composite only the right-side scenery so existing machine coordinates and playable dirt-road pixels stay unchanged.
 - GameMap owns the shared mining ON state; MachineDrumLever and the proximity-driven miner use the same state and drive only MachineGear, leaving the gold drum in the map image unanimated.
 - MachineGear rotates the original top plate with inverse conical projection, preserving the fixed bearing and rim and excluding bearing pixels from the moving metal; this prevents the photographed vent from stretching into the gear. No separate fan is rendered.
 - GameMap owns the water ON state (independent of mining) and passes it to WaterPumpControl, which keeps its world-positioned glass-pipe/lever overlays; only pipe pixels are replaced, and ON-only SVG currents travel from pond to pump to mine so map panning cannot detach the water animation.
