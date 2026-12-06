@@ -4,7 +4,7 @@ import { WaterPumpControl } from "./WaterPumpControl";
 import { PlayerCharacter } from "./PlayerCharacter";
 import { PlayerJoystick } from "./PlayerJoystick";
 import type { MoveInput } from "@/game/sim/player";
-import mapImage from "@/assets/mining_map_entry_arrow.png.asset.json";
+import mapImage from "@/assets/mining_map_entry_smooth.png.asset.json";
 import { MiningAttendant } from './MiningAttendant';
 import { WaterKeeper } from './WaterKeeper';
 import { createMiningRuntime } from '@/game/sim/mining-runtime';
