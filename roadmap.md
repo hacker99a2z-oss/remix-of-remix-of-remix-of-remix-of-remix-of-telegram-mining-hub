@@ -22,4 +22,4 @@
 - [x] Build the annotated race track along the exact red center path with uniform width, red-white curbs and gap-free tyre rows; omit the accidental dark line.
 - [x] Remove the race track again; restore the open grass right side.
 - [x] Restore the uploaded reference track, remove its marked horizontal crossbar, and clear the marked infield to green ground without moving the existing game objects.
-- [x] Add a two-pillar Entry gate at the marked dirt-road junction and blend the dirt road into the race track.
+- [x] Replace the gate with a painted "Entry →" road marking and blend the dirt road into the track.
